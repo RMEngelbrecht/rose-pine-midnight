@@ -1,0 +1,7 @@
+authors = ["RME"]
+description = "Classy minimalist - yet easy on the eyes."
+id = "rose-pine-black-theme"
+name = "Rosé Pine Black"
+repository = "https://github.com/rmengelbrecht/rose-pine-black"
+schema_version = 1
+version = "1.0.0"
