@@ -1,7 +1,7 @@
 authors = ["RME"]
-description = "Classy minimalist - yet easy on the eyes."
-id = "rose-pine-black-theme"
-name = "Rosé Pine Black"
-repository = "https://github.com/rmengelbrecht/rose-pine-black"
+description = "All natural pine, faux fur and midnight vibes."
+id = "rose-pine-midnight-theme"
+name = "Rosé Pine Midnight"
+repository = "https://github.com/rmengelbrecht/rose-pine-midnight"
 schema_version = 1
 version = "1.0.0"

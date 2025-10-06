@@ -1,11 +1,11 @@
 {
   "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
-  "name": "Rosé Pine Black",
+  "name": "Rosé Pine Midnight",
   "author": "RME",
   "themes": [
     {
       "appearance": "dark",
-      "name": "Rosé Pine Black",
+      "name": "Rosé Pine Midnight",
       "style": {
         "editor.foreground": "#c4a7e7",
         "editor.background": "#000000",
